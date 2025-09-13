@@ -12,7 +12,7 @@
 </dependency>
 
 
-<!-- https://mvnrepository.com/artifact/io.cucumber/cucumber-junit -->
+<!-- https://mvnrepository.com/artifact/io.cucumber/cucumber-junit --Test>
 <dependency>
     <groupId>io.cucumber</groupId>
     <artifactId>cucumber-junit</artifactId>
